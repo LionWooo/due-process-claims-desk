@@ -47,7 +47,7 @@ Retrieval cuts the context bill by 87% and changes no decision. Shared memory is
 changes the decisions: six claims that were stuck at a person's desk get closed, and one
 wrong approval is not repeated. Meko's own accounting for the memory arm: **86% of the
 context tokens saved** over sending the whole knowledge base (86,000 sent, 512,000 saved,
-31 searches).
+30 searches).
 
 ## Run it
 

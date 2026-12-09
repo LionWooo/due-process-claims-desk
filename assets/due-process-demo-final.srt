@@ -1,0 +1,148 @@
+1
+00:00:00,450 --> 00:00:02,810
+Thirty warranty claims, same agents,
+
+2
+00:00:03,052 --> 00:00:04,812
+three ways of giving them context.
+
+3
+00:00:05,183 --> 00:00:06,816
+This is the one with shared memory.
+
+4
+00:00:07,186 --> 00:00:08,500
+This claim is refused,
+
+5
+00:00:08,691 --> 00:00:10,626
+and the line under it says who refused it.
+
+6
+00:00:11,312 --> 00:00:12,524
+The desk had approved it.
+
+7
+00:00:12,895 --> 00:00:15,025
+The reviewer reversed it in one sentence:
+
+8
+00:00:15,305 --> 00:00:16,390
+the order was refunded,
+
+9
+00:00:16,810 --> 00:00:18,862
+so the machine in their hands is not the one we
+
+10
+00:00:18,902 --> 00:00:19,452
+sold.
+
+11
+00:00:21,612 --> 00:00:23,819
+This next claim the desk decided alone,
+
+12
+00:00:24,201 --> 00:00:27,709
+following a person's correction on C-0012.
+
+13
+00:00:28,080 --> 00:00:29,735
+The narrower precedent wins.
+
+14
+00:00:30,434 --> 00:00:33,074
+The desk skipped one check: the order status.
+
+15
+00:00:33,445 --> 00:00:34,784
+A precedent covered proof,
+
+16
+00:00:35,129 --> 00:00:36,746
+so it never re-opened the order.
+
+17
+00:00:37,432 --> 00:00:39,384
+Seven sentences of shared memory,
+
+18
+00:00:39,690 --> 00:00:41,957
+each with a scope and the claims that read it.
+
+19
+00:00:46,032 --> 00:00:47,690
+This claim stopped for evidence,
+
+20
+00:00:47,933 --> 00:00:49,514
+then resumed from its own trace:
+
+21
+00:00:49,820 --> 00:00:52,547
+three stages reused, three turns added.
+
+22
+00:00:53,246 --> 00:00:55,147
+The earlier turns held the conclusion,
+
+23
+00:00:55,529 --> 00:00:57,415
+so the desk continued from them instead of
+
+24
+00:00:57,455 --> 00:00:58,396
+starting again.
+
+25
+00:00:59,068 --> 00:01:01,147
+The evidence still shows the skipped check,
+
+26
+00:01:01,491 --> 00:01:03,300
+which is how the next person found it.
+
+27
+00:01:03,978 --> 00:01:06,146
+Three arms, the same thirty claims.
+
+28
+00:01:06,517 --> 00:01:09,130
+Memory closed six claims the other two left with a
+
+29
+00:01:09,170 --> 00:01:11,616
+person, and stopped the one wrong approval.
+
+30
+00:01:12,296 --> 00:01:13,941
+Where a person changed the desk,
+
+31
+00:01:14,120 --> 00:01:16,299
+the correction became a learning the next claim
+
+32
+00:01:16,339 --> 00:01:17,000
+followed.
+
+33
+00:01:17,686 --> 00:01:18,630
+Synthetic data,
+
+34
+00:01:18,872 --> 00:01:21,041
+expected outcomes written from the policy,
+
+35
+00:01:21,359 --> 00:01:22,903
+guards compiled by hand.
+
+36
+00:01:23,274 --> 00:01:24,792
+What is not proven is said here,
+
+37
+00:01:25,098 --> 00:01:26,523
+and the tests are the argument.
+

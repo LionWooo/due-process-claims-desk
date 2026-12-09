@@ -61,7 +61,7 @@ That isolates two effects that are usually reported together:
 ## What Meko measured
 
 - `context_efficiency`: 86% saved — 86,000 tokens sent by `context_search` against 512,000
-  that the whole knowledge base would have cost, over 31 searches.
+  that the whole knowledge base would have cost, over 30 searches.
 - `context_size`: 30,721 tokens in the datapack — 24,000 in the knowledge base, 6,721 across
   160 conversations. Promoted memories are counted in the knowledge base, not in `memories`,
   which is why the memories count reads zero.

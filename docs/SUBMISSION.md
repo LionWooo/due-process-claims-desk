@@ -90,7 +90,7 @@ Same agents, same 30 claims, three ways. Numbers from `data/eval.json`.
   one wrong approval from being repeated. Three human learnings were each followed by the next
   similar claim; a fourth later claim correctly did not follow, because its scope did not match.
 - **Meko's own accounting:** 86% of context tokens saved over sending the whole knowledge base
-  (86,000 sent, 512,000 saved, 31 searches).
+  (86,000 sent, 512,000 saved, 30 searches).
 - **Resume:** the stopped claim reused 3 stages from its trace, added 3 turns, and closed.
 
 ## Evidence a judge can check
@@ -105,6 +105,16 @@ Same agents, same 30 claims, three ways. Numbers from `data/eval.json`.
   the skipped check, the resume, the memory tab, the auditor, mobile, zero console errors.
 - `data/report.md` → the audit report, generated from the trace data.
 - `data/case-files/` → the same case files that were stored as Meko artifacts.
+
+## Where each judging criterion is answered
+
+| Criterion (weight) | The claim | Where the judge can check it in one click |
+| --- | --- | --- |
+| **Use of Meko (30%)** | All six surfaces are load-bearing: knowledge base (6 policy documents), conversations with `reasoning`+`plan` (one per stage), collective memory (4 precedents + 3 learnings promoted from human rulings), artifacts (30 case files), decision tracing (the page *is* the trace), `context_search` (policy + precedent, with Meko's own token accounting). Cross-agent sharing: `tests/test_live_meko.py` reads the memory from a second agent's conversation. | “How Meko is used” table above; auditor tab; `data/eval.json` → `meko` |
+| **Impact & usefulness (25%)** | A refusal a customer can understand and a reviewer can audit; the skipped check and the reversal are on the record. | C-0027 walkthrough: §1–§3 of the page, `docs/TRACE-GUIDE.md` |
+| **Technical execution (20%)** | 38 rule/guard checks, 15 live-Meko checks, 28 browser checks, zero console errors; the three-arm bench is reproducible with `make all`. | `make test && make live && make e2e` |
+| **Innovation (15%)** | Memory that outlives the agent without losing its scope, plus an explicit guard that decides *when a memory applies* — and a fourth repeat claim correctly does **not** follow it. | `desk/policy.py` → `SEED_GUARDS`; C-0030 in the audit report |
+| **Presentation (10%)** | A walkthrough cut to the theme's own two-minute test, with the timestamps written down. | `docs/TRACE-GUIDE.md` (0:00–2:00), `docs/DEMO-SCRIPT.md`, `assets/due-process-demo.webm` |
 
 ## What a person still does
 
