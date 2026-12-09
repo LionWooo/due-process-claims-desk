@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/_arm_*.json
+assets/_video/
+.venv/

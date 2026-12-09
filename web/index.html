@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Due Process — every decision arrives with its case file</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="rail">
+    <div class="brand">
+      <div class="mark">§</div>
+      <div>
+        <h1>Due&nbsp;Process</h1>
+        <p>Every decision arrives with its case file.</p>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <button data-view="desk" class="active">Desk <span class="k">30</span></button>
+      <button data-view="memory">Shared memory <span class="k" id="mem-count">7</span></button>
+      <button data-view="audit">Auditor</button>
+      <button data-view="method">Method</button>
+    </nav>
+    <div class="rail-foot">
+      <div class="stat"><b id="stat-decided">30</b><span>decisions</span></div>
+      <div class="stat"><b id="stat-human">7</b><span>by a person</span></div>
+      <div class="stat"><b>100%</b><span>traced</span></div>
+      <p class="tiny" id="run-stamp">recorded run</p>
+    </div>
+  </aside>
+
+  <main class="main">
+    <section id="view-desk" class="view active">
+      <div class="list-pane">
+        <div class="list-head">
+          <input id="search" type="search" placeholder="Search claims, products, clauses" autocomplete="off">
+          <div class="filters" id="filters">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="approve">Approved</button>
+            <button class="chip" data-filter="refuse">Refused</button>
+            <button class="chip" data-filter="person">A person</button>
+            <button class="chip" data-filter="band">Band</button>
+          </div>
+        </div>
+        <ol class="claims" id="claims"></ol>
+      </div>
+      <article class="detail" id="detail"></article>
+    </section>
+
+    <section id="view-memory" class="view">
+      <header class="view-head">
+        <h2>Shared memory</h2>
+        <p>Seven sentences a person left behind, promoted into the datapack's collective memory.
+          Each one shows its scope, who said it, and which later claims read it.</p>
+      </header>
+      <div id="memory-list" class="memory-list"></div>
+    </section>
+
+    <section id="view-audit" class="view">
+      <header class="view-head">
+        <h2>Auditor</h2>
+        <p>What a reviewer, or a regulator, can check without opening the code.</p>
+      </header>
+      <div id="audit-body"></div>
+    </section>
+
+    <section id="view-method" class="view">
+      <header class="view-head">
+        <h2>Method</h2>
+        <p>What this is, what it runs on, and what it does not claim.</p>
+      </header>
+      <div id="method-body" class="prose"></div>
+    </section>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

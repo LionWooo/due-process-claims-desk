@@ -1,0 +1,409 @@
+{
+ "generated_at": "2026-12-10T00:29:07",
+ "claims": 30,
+ "arms": {
+  "baseline": {
+   "claims": 30,
+   "decided": 24,
+   "waiting_for_a_person": 6,
+   "correct": 23,
+   "wrong": 1,
+   "accuracy": 0.958,
+   "human_decisions": 7,
+   "agent_decisions": 17,
+   "avg_tokens": 10122,
+   "total_tokens": 303655,
+   "citations": 30,
+   "traced_decisions": 30,
+   "reused_precedent": 0,
+   "followed_learning": 0
+  },
+  "retrieval": {
+   "claims": 30,
+   "decided": 24,
+   "waiting_for_a_person": 6,
+   "correct": 23,
+   "wrong": 1,
+   "accuracy": 0.958,
+   "human_decisions": 7,
+   "agent_decisions": 17,
+   "avg_tokens": 1342,
+   "total_tokens": 40247,
+   "citations": 30,
+   "traced_decisions": 30,
+   "reused_precedent": 0,
+   "followed_learning": 0
+  },
+  "memory": {
+   "claims": 30,
+   "decided": 30,
+   "waiting_for_a_person": 0,
+   "correct": 30,
+   "wrong": 0,
+   "accuracy": 1.0,
+   "human_decisions": 7,
+   "agent_decisions": 23,
+   "avg_tokens": 1356,
+   "total_tokens": 40674,
+   "citations": 30,
+   "traced_decisions": 30,
+   "reused_precedent": 6,
+   "followed_learning": 3
+  }
+ },
+ "consistency": {
+  "baseline": {
+   "pairs": [
+    {
+     "claim": "C-0017",
+     "original": "C-0001",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0018",
+     "original": "C-0002",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0019",
+     "original": "C-0005",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0020",
+     "original": "C-0010",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0021",
+     "original": "C-0007",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0022",
+     "original": "C-0012",
+     "same_outcome": false,
+     "outcome": "approve",
+     "original_outcome": "refuse"
+    }
+   ],
+   "agreed": 5,
+   "total": 6
+  },
+  "retrieval": {
+   "pairs": [
+    {
+     "claim": "C-0017",
+     "original": "C-0001",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0018",
+     "original": "C-0002",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0019",
+     "original": "C-0005",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0020",
+     "original": "C-0010",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0021",
+     "original": "C-0007",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0022",
+     "original": "C-0012",
+     "same_outcome": false,
+     "outcome": "approve",
+     "original_outcome": "refuse"
+    }
+   ],
+   "agreed": 5,
+   "total": 6
+  },
+  "memory": {
+   "pairs": [
+    {
+     "claim": "C-0017",
+     "original": "C-0001",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0018",
+     "original": "C-0002",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0019",
+     "original": "C-0005",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0020",
+     "original": "C-0010",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0021",
+     "original": "C-0007",
+     "same_outcome": true,
+     "outcome": "approve",
+     "original_outcome": "approve"
+    },
+    {
+     "claim": "C-0022",
+     "original": "C-0012",
+     "same_outcome": true,
+     "outcome": "refuse",
+     "original_outcome": "refuse"
+    }
+   ],
+   "agreed": 6,
+   "total": 6
+  }
+ },
+ "propagation": [
+  {
+   "learning_from": "C-0012",
+   "band": "impact",
+   "decision": "refuse",
+   "affects": [
+    {
+     "claim": "C-0022",
+     "outcome": "refuse",
+     "followed": true,
+     "cited_learning": true
+    }
+   ],
+   "followed": 1,
+   "later": 1
+  },
+  {
+   "learning_from": "C-0025",
+   "band": "B1",
+   "decision": "refuse",
+   "affects": [
+    {
+     "claim": "C-0026",
+     "outcome": "refuse",
+     "followed": true,
+     "cited_learning": true
+    }
+   ],
+   "followed": 1,
+   "later": 1
+  },
+  {
+   "learning_from": "C-0027",
+   "band": "B3",
+   "decision": "refuse",
+   "affects": [
+    {
+     "claim": "C-0028",
+     "outcome": "refuse",
+     "followed": true,
+     "cited_learning": true
+    },
+    {
+     "claim": "C-0030",
+     "outcome": "approve",
+     "followed": false,
+     "cited_learning": false
+    }
+   ],
+   "followed": 1,
+   "later": 2
+  }
+ ],
+ "resumed": {
+  "baseline": [
+   {
+    "claim": "C-0023",
+    "reused": [],
+    "outcome": "escalate",
+    "turns_added": 6
+   },
+   {
+    "claim": "C-0024",
+    "reused": [],
+    "outcome": "escalate",
+    "turns_added": 6
+   },
+   {
+    "claim": "C-0026",
+    "reused": [],
+    "outcome": "escalate",
+    "turns_added": 6
+   },
+   {
+    "claim": "C-0028",
+    "reused": [],
+    "outcome": "escalate",
+    "turns_added": 6
+   },
+   {
+    "claim": "C-0029",
+    "reused": [],
+    "outcome": "escalate",
+    "turns_added": 6
+   },
+   {
+    "claim": "C-0030",
+    "reused": [],
+    "outcome": "escalate",
+    "turns_added": 6
+   }
+  ],
+  "retrieval": [
+   {
+    "claim": "C-0023",
+    "reused": [
+     "intake",
+     "policy",
+     "precedent"
+    ],
+    "outcome": "escalate",
+    "turns_added": 6
+   },
+   {
+    "claim": "C-0024",
+    "reused": [
+     "intake",
+     "policy",
+     "precedent"
+    ],
+    "outcome": "escalate",
+    "turns_added": 6
+   },
+   {
+    "claim": "C-0026",
+    "reused": [
+     "intake",
+     "policy",
+     "precedent"
+    ],
+    "outcome": "escalate",
+    "turns_added": 6
+   },
+   {
+    "claim": "C-0028",
+    "reused": [
+     "intake",
+     "policy",
+     "precedent"
+    ],
+    "outcome": "escalate",
+    "turns_added": 6
+   },
+   {
+    "claim": "C-0029",
+    "reused": [
+     "intake",
+     "policy",
+     "precedent"
+    ],
+    "outcome": "escalate",
+    "turns_added": 6
+   },
+   {
+    "claim": "C-0030",
+    "reused": [
+     "intake",
+     "policy",
+     "precedent"
+    ],
+    "outcome": "escalate",
+    "turns_added": 6
+   }
+  ],
+  "memory": [
+   {
+    "claim": "C-0023",
+    "reused": [
+     "intake",
+     "policy",
+     "precedent"
+    ],
+    "outcome": "approve",
+    "turns_added": 3
+   }
+  ]
+ },
+ "meko": {
+  "context_efficiency": {
+   "saved_pct": 86,
+   "tokens_saved": 512000,
+   "tokens_sent": 86000
+  },
+  "context_relevance": {
+   "high": 0,
+   "low": 76,
+   "mid": 10,
+   "relevant_pct": 12
+  },
+  "context_size": {
+   "tokens": 30721,
+   "knowledge": {
+    "count": 24,
+    "tokens": 24000
+   },
+   "memories": {
+    "count": 0,
+    "tokens": 0
+   },
+   "conversations": {
+    "count": 160,
+    "tokens": 6721
+   }
+  },
+  "datapack_id": "fa052ed9-fb74-4ca1-8dec-97e7071242e7",
+  "datapack_name": "due-process memory 002814",
+  "days": 90,
+  "searches": 30,
+  "used_default": false
+ },
+ "meko_calls": 540,
+ "meko_tokens": {
+  "sent": 86000,
+  "saved": 512000
+ },
+ "method": {
+  "token_estimate": "about four characters per token, the same estimate in every arm",
+  "expected_outcomes": "written by the author of the dataset from the policy and from the human rulings; the agents never see them"
+ }
+}
