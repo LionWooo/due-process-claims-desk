@@ -117,7 +117,7 @@ def main():
     check("a human decision is behind every band's first case",
           all(next(c for c in cases if c["id"] == cid)["decided_by"] != "desk"
               for cid in SEED_HUMAN_DECISIONS))
-    check("the two reversals a person made are recorded",
+    check("the three corrections a person made are recorded",
           len([c for c in cases if (c.get("human") or {}).get("kind") == "learning"]) == 3)
 
     with open(os.path.join(HERE, "data", "report.md")) as fh:

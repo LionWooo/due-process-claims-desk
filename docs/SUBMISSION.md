@@ -32,7 +32,7 @@ case in `docs/TRACE-GUIDE.md`. In short, on claim C-0027:
 5. **The trace** — five stages, each with its reasoning, its retrieved context and distances,
    its plan and its token count.
 6. **What would have changed it** — two counterfactuals.
-7. **What it cost** — 1,477 tokens with the case file; the pasted-policy desk would have
+7. **What it cost** — 1,499 tokens with the case file; the pasted-policy desk would have
    approved the claim the person had to reverse.
 
 ## What it does

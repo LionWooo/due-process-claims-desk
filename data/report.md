@@ -14,7 +14,7 @@ Every decision below was produced by the pipeline in `desk/`, whose turns, citat
 | Human decisions | 7 | 7 | 7 |
 | Average tokens per claim | 10122 | 1342 | 1356 |
 
-Shared memory closed 6 claims that the other two arms left at a person's desk, and reversed one wrong approval (C-0022) that both other arms repeated.
+Shared memory closed 6 claims that the other two arms left at a person's desk, and prevented the wrong approval both other arms made on C-0022 — a repeat of a claim a person had already corrected.
 
 ## Consistency on repeat claims
 

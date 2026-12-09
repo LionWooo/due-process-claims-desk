@@ -167,8 +167,8 @@ def report(run: dict, ev: dict) -> str:
         lines.append(f"| {label} | {a['baseline'][key]} | {a['retrieval'][key]} | {a['memory'][key]} |")
     lines.append("")
     lines.append(f"Shared memory closed {a['memory']['decided'] - a['baseline']['decided']} claims that "
-                 f"the other two arms left at a person's desk, and reversed one wrong approval "
-                 f"(C-0022) that both other arms repeated.")
+                 f"the other two arms left at a person's desk, and prevented the wrong approval both "
+                 f"other arms made on C-0022 — a repeat of a claim a person had already corrected.")
     lines.append("")
     lines.append("## Consistency on repeat claims")
     lines.append("")

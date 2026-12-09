@@ -55,7 +55,7 @@ fastest way for a reader to check they understood the rule.
 
 ## 2:00 — What it cost, and what the other desk would have done
 
-§8: 1,477 tokens with the case file, 9,8xx without it — and the pasted-policy desk would
+§8: 1,499 tokens with the case file, 11,065 without it — and the pasted-policy desk would
 have **approved** the claim, the outcome the person had to reverse.
 
 ---
