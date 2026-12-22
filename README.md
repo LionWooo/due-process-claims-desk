@@ -2,6 +2,8 @@
 
 **A warranty claims desk whose decisions carry their own case file.**
 
+Public repository: https://github.com/LionWooo/due-process-claims-desk — run `python3 serve.py` and open http://127.0.0.1:8100/web/ (offline, no key), or `make test && make e2e` to verify.
+
 Built for **ContextCon: Remember Everything** (YugabyteDB / HackerEarth), theme 07 —
 *Show Your Work*: anyone should be able to answer "why did the agent do that?" in two minutes.
 

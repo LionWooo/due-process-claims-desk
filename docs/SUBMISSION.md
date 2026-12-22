@@ -4,10 +4,10 @@
 same run is measured against a pasted-policy control.
 **Project:** Due Process — a warranty claims desk whose decisions carry their own case file.
 **Team:** solo.
-**Repository:** `work/contest/hackathon-3/due-process/` (push target `due-process-claims-desk`).
+**Repository (public):** https://github.com/LionWooo/due-process-claims-desk (branch `master`).
 **Demo video:** `assets/due-process-demo-final.mp4` (88 s, English narration + captions; the silent `assets/due-process-demo.webm` is the raw walkthrough, narration in
 `docs/DEMO-SCRIPT.md`). Upload as a public link before submitting.
-**Live page:** `python3 serve.py` → `http://127.0.0.1:8100/web/` (offline, no key).
+**Live page:** `python3 serve.py` → `http://127.0.0.1:8100/web/` (offline, no key; run from a clone of the repository above).
 
 ---
 
